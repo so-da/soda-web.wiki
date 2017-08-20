@@ -35,3 +35,9 @@ facebook 은 social graph 를 linkedin 은 학교/회사 또는 그 밖에 경�
 ## 장소 추천
 
 - BM 로 활용 할 수도...
+
+## 설정
+
+### 시간대
+
+* [react-dnd](http://react-dnd.github.io/react-dnd/) 를 사용하여 시간대 선택하고 Drag & Drop 구현 
