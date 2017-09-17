@@ -3,7 +3,7 @@ Welcome to the soda-web!
 ```
 매주 일요일 오후 5시 반에 상봉역 근처 카페에 디자이너/개발자들이 모여서 서비스 만들고 있습니다.
 ```
-단톡방으로 오세요~ https://open.kakao.com/o/g7lQMQx
+단톡방에 놀러 오세요~ https://open.kakao.com/o/g7lQMQx
 
 
 # Needs
